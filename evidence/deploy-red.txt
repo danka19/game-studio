@@ -1,0 +1,66 @@
+test_drift_after_install_and_damaged_backup (__main__.Installer.test_drift_after_install_and_damaged_backup) ... FAIL
+test_manual_change (__main__.Installer.test_manual_change) ... FAIL
+test_roundtrip (__main__.Installer.test_roundtrip) ... FAIL
+test_starter (__main__.Installer.test_starter) ... FAIL
+
+======================================================================
+FAIL: test_drift_after_install_and_damaged_backup (__main__.Installer.test_drift_after_install_and_damaged_backup)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 48, in test_drift_after_install_and_damaged_backup
+    self.deploy('install')
+    ~~~~~~~~~~~^^^^^^^^^^^
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 29, in deploy
+    return self.cmd('tools/deploy.py',action,'--home',self.home,'--backup',self.back,ok=ok)
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 26, in cmd
+    self.assertEqual(r.returncode==0,ok,r.stdout+r.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False != True : ~\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe: can't open file '~\\Documents\\Projects\\game-studio\\tools\\deploy.py': [Errno 2] No such file or directory
+
+
+======================================================================
+FAIL: test_manual_change (__main__.Installer.test_manual_change)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 44, in test_manual_change
+    self.assertIn('drift',self.deploy('install',False))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'drift' not found in "~\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe: can't open file '~\\\\Documents\\\\Projects\\\\game-studio\\\\tools\\\\deploy.py': [Errno 2] No such file or directory\n"
+
+======================================================================
+FAIL: test_roundtrip (__main__.Installer.test_roundtrip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 31, in test_roundtrip
+    self.assertIn('game-idea-review',self.deploy('plan'))
+                                     ~~~~~~~~~~~^^^^^^^^
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 29, in deploy
+    return self.cmd('tools/deploy.py',action,'--home',self.home,'--backup',self.back,ok=ok)
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 26, in cmd
+    self.assertEqual(r.returncode==0,ok,r.stdout+r.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False != True : ~\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe: can't open file '~\\Documents\\Projects\\game-studio\\tools\\deploy.py': [Errno 2] No such file or directory
+
+
+======================================================================
+FAIL: test_starter (__main__.Installer.test_starter)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 59, in test_starter
+    self.deploy('install')
+    ~~~~~~~~~~~^^^^^^^^^^^
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 29, in deploy
+    return self.cmd('tools/deploy.py',action,'--home',self.home,'--backup',self.back,ok=ok)
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 26, in cmd
+    self.assertEqual(r.returncode==0,ok,r.stdout+r.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False != True : ~\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe: can't open file '~\\Documents\\Projects\\game-studio\\tools\\deploy.py': [Errno 2] No such file or directory
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.988s
+
+FAILED (failures=4)

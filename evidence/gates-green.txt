@@ -1,0 +1,16 @@
+✔ reject dependency cycles, disallowed edges and missing imports (285.9237ms)
+✔ real module boundaries (65.2157ms)
+✔ uncovered, stale and ambiguous mutations block acceptance (0.4739ms)
+✔ every parcel setting is killed by its own behavioral test (758.202ms)
+ℹ bring → effect bring failed as expected
+ℹ open → effect open failed as expected
+ℹ robot → effect robot failed as expected
+ℹ reward → effect reward failed as expected
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1254.3979

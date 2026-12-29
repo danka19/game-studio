@@ -1,0 +1,23 @@
+✔ approved plan and QA match delivered game (2.7065ms)
+✔ source package: ESM dependencies, Python and YAML (1900.1049ms)
+✔ local and automatic checks cover the same release (8.9646ms)
+✔ on the copied Stamper the two rules must actually differ (152.0191ms)
+✔ game-studio discoverable, shared protocol and working links (7.9544ms)
+✔ game-docs discoverable, shared protocol and working links (2.8644ms)
+✔ game-concept discoverable, shared protocol and working links (1.2529ms)
+✔ game-market discoverable, shared protocol and working links (1.9553ms)
+✔ game-idea-review discoverable, shared protocol and working links (8.5418ms)
+✔ game-design-workshop discoverable, shared protocol and working links (2.098ms)
+✔ game-simulation discoverable, shared protocol and working links (1.6127ms)
+✔ game-qa discoverable, shared protocol and working links (1.0551ms)
+✔ game-playtest discoverable, shared protocol and working links (1.2457ms)
+✔ all commands routed, dependencies visible (1.6143ms)
+✔ example navigation (5.5308ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2177.8997

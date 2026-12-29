@@ -1,0 +1,24 @@
+test_all_assignable_roles (test_check_turn.TestControl.test_all_assignable_roles) ... ok
+test_good (test_check_turn.TestControl.test_good) ... ok
+test_incomplete_is_not_a_pass (test_check_turn.TestControl.test_incomplete_is_not_a_pass) ... ok
+test_no_critic (test_check_turn.TestControl.test_no_critic) ... ok
+test_no_recursion (test_check_turn.TestControl.test_no_recursion) ... ok
+test_old_source_or_empty_contribution (test_check_turn.TestControl.test_old_source_or_empty_contribution) ... ok
+test_project_hook (test_check_turn.TestControl.test_project_hook) ... ok
+test_wrong_models_and_roles (test_check_turn.TestControl.test_wrong_models_and_roles) ... ok
+test_active_parent_with_finished_child_uses_actual_models (test_turn_evidence.CollectTest.test_active_parent_with_finished_child_uses_actual_models) ... ok
+test_checks_an_older_worker_followup_without_treating_it_as_fresh (test_turn_evidence.CollectTest.test_checks_an_older_worker_followup_without_treating_it_as_fresh) ... ok
+test_does_not_credit_completion_without_child_final_result (test_turn_evidence.CollectTest.test_does_not_credit_completion_without_child_final_result) ... ok
+test_does_not_credit_requests_without_matching_start_in_this_turn (test_turn_evidence.CollectTest.test_does_not_credit_requests_without_matching_start_in_this_turn) ... ok
+test_finds_child_spawned_long_after_parent_session_creation (test_turn_evidence.CollectTest.test_finds_child_spawned_long_after_parent_session_creation) ... ok
+test_inherited_reused_and_unproven_context (test_turn_evidence.CollectTest.test_inherited_reused_and_unproven_context) ... ok
+test_real_studio_turn_if_the_recorded_rollouts_are_available (test_turn_evidence.CollectTest.test_real_studio_turn_if_the_recorded_rollouts_are_available) ... skipped 'recorded local rollouts require the original workstation and checkout'
+test_rejects_mismatched_parent_root_and_unknown_turn (test_turn_evidence.CollectTest.test_rejects_mismatched_parent_root_and_unknown_turn) ... ok
+test_rejects_parent_rollout_renamed_to_another_thread (test_turn_evidence.CollectTest.test_rejects_parent_rollout_renamed_to_another_thread) ... ok
+test_rejects_wrong_parent_session_turn_or_project (test_turn_evidence.CollectTest.test_rejects_wrong_parent_session_turn_or_project) ... ok
+test_searches_exact_child_id_one_day_either_side (test_turn_evidence.CollectTest.test_searches_exact_child_id_one_day_either_side) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.444s
+
+OK (skipped=1)

@@ -1,0 +1,127 @@
+✖ Z/X/Y: timed reveal, no duplicate, recover, rollback (2.5168ms)
+✖ parameter inventory (19.4977ms)
+✖ effect bring (2.5988ms)
+✖ effect open (0.212ms)
+✖ effect robot (0.2033ms)
+✖ effect reward (0.1565ms)
+✖ atomic load and combinations (0.2315ms)
+✖ playable CLI: help, recovery and optional hint (88.4404ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 0
+ℹ fail 8
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 257.1353
+
+✖ failing tests:
+
+test at tests\parcel.test.mjs:5:1
+✖ Z/X/Y: timed reveal, no duplicate, recover, rollback (2.5168ms)
+  AssertionError [ERR_ASSERTION]: missing parcel session
+  + actual - expected
+  
+  + 'undefined'
+  - 'function'
+  
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/parcel.test.mjs:6:9)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.start (node:internal/test_runner/test:1015:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'undefined',
+    expected: 'function',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\parcel.test.mjs:22:1
+✖ parameter inventory (19.4977ms)
+  TypeError: Cannot convert undefined or null to object
+      at Object.keys (<anonymous>)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/parcel.test.mjs:22:56)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+
+test at tests\parcel.test.mjs:23:61
+✖ effect bring (2.5988ms)
+  TypeError: Cannot read properties of undefined (reading 'bring')
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/parcel.test.mjs:24:30)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+
+test at tests\parcel.test.mjs:23:61
+✖ effect open (0.212ms)
+  TypeError: Cannot read properties of undefined (reading 'open')
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/parcel.test.mjs:24:30)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+
+test at tests\parcel.test.mjs:23:61
+✖ effect robot (0.2033ms)
+  TypeError: Cannot read properties of undefined (reading 'robot')
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/parcel.test.mjs:24:30)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+
+test at tests\parcel.test.mjs:23:61
+✖ effect reward (0.1565ms)
+  TypeError: Cannot read properties of undefined (reading 'reward')
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/parcel.test.mjs:24:30)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+
+test at tests\parcel.test.mjs:29:1
+✖ atomic load and combinations (0.2315ms)
+  TypeError: Parcel is not a constructor
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/parcel.test.mjs:30:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+
+test at tests\parcel.test.mjs:35:1
+✖ playable CLI: help, recovery and optional hint (88.4404ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /Подсказка/. Input:
+  
+  ''
+  
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/parcel.test.mjs:37:9)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '',
+    expected: /Подсказка/,
+    operator: 'match',
+    diff: 'simple'
+  }

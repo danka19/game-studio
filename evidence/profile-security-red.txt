@@ -1,0 +1,29 @@
+✖ profile: local Git configuration cannot redirect a profile to another repository (3092.8423ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3187.285
+
+✖ failing tests:
+
+test at tests\profile-security.test.mjs:8:1
+✖ profile: local Git configuration cannot redirect a profile to another repository (3092.8423ms)
+  AssertionError [ERR_ASSERTION]: SAVED: локальная ревизия 935f641c-b8e9-448e-843d-3f1f98b9e395
+  SYNCED: обмен проверен
+  
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/profile-security.test.mjs:32:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.start (node:internal/test_runner/test:1015:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 0,
+    operator: 'notStrictEqual',
+    diff: 'simple'
+  }

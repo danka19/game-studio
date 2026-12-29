@@ -1,0 +1,54 @@
+{
+  "AGENTS.md": "e072c05a1abdb53ea7b5ebae2a6328939ba225b5c009dda77aa74758eeaf9ccc",
+  "game-studio-install.json": "de1eabcbec1f374d0e36894266b6f263e58e66f9f6a193dc27e9f98d3bda4f16",
+  "skills/game-concept": {
+    "SKILL.md": "944d725f98952f7e27707c2298c4b7809c8a76f2eaff2b8a4e92a9fbb6496821"
+  },
+  "skills/game-design-workshop": {
+    "SKILL.md": "fd7c415147047da56589b673e24c3b2736b5fb78d434b9af7bebd5ffd96aee68"
+  },
+  "skills/game-docs": {
+    "SKILL.md": "a001cd0c16bb5d48ffafff98fd31f5f88e68c10518907cd19a2fa05d853e85ca",
+    "references/migration.md": "cd214bd6a7fee32a5f38fa8f335c6658b283f0205b4da9f8e3265bcdab8b9621",
+    "references/project-docs.md": "a3088013c5847373b295b5a1dc3eaf9561f489fc1416b7bf48c29c1817bfe148",
+    "scripts/docs.mjs": "c07b4e8b88354ed3b19d2b5b6640d4ea53a84e12ac13f805e70f557915273017"
+  },
+  "skills/game-idea-review": {
+    "SKILL.md": "cd46f320225edbb2ae41921249cbe42eef72a4b468fb2e3563bdc98dd58c896f",
+    "agents/openai.yaml": "d33aa2067f5b883182628262759eb5cc47851cf2aeb22188cd57098b7c505ab7",
+    "references/auditor.md": "d022757bc6b937832e0669f6e9e4c01d13d6b0ffc544831c16cd2bcf1bab8742",
+    "references/concept.md": "17a1e53791078bb19aef6d1de108c1ffd196598b86efeefbc732ad9f250a3303",
+    "references/method.md": "2a2080834bf48d17f1f82694beeb2a522eed19fad78e091755949b760c12ca78",
+    "references/project.md": "85faba024ed297c90e4d2460e6f01cee890357af06a2dc1e36fa1248f0c8157a",
+    "references/report.md": "588ff31acd28df09592b8852f080bb4b0e8481b4ccd9d91226c06326ad5c0e02",
+    "references/reviewers.md": "000292907bb7d9747a939c329ae1ff7e0853fc5e73a1d70bdd4fca82e1689b55",
+    "scripts/check_brief.py": "bdb619c11fc184cf97eae4df4c163dc6f4f63c92940c1d3f33b412d3856dfee4",
+    "scripts/check_report.py": "9481fbf4183b0c36832bbd6fadce6c3d030b9bc020f0210d1d7018ad6d8ec376"
+  },
+  "skills/game-market": {
+    "SKILL.md": "0e96cccf418a2a37562168338e3b67f9e828d4e318edb1a4844f0d3f691379c2",
+    "references/market.md": "ad5d06648dafbedb4d679395916cad4940b7b41d1f262f0636e8c78ca61b01ed"
+  },
+  "skills/game-playtest": {
+    "SKILL.md": "95e383826c096a00b8c0551230731857c16b05c961618d52301925aa1b618024"
+  },
+  "skills/game-qa": {
+    "SKILL.md": "150933c4a4301fa1465dac7a7a60d8773e27a3af6df7533c6b911b4c24289e98"
+  },
+  "skills/game-simulation": {
+    "SKILL.md": "ab7be7a247a842b2e96151bfa4ee9370c544184e8583b39a4b267bf3dcbdab43",
+    "scripts/compare.mjs": "0135c653b935630b9f6df8ce6df218afc499c46be9e4d79a7a6b596985dc97b2"
+  },
+  "skills/game-studio": {
+    "SKILL.md": "8f9079c0ebd6298fbdeea7c3173dda2d6a91ab394e42b3dc6580b95de3a9acc0",
+    "references/engineering.md": "e41914cbcceec1e6f5c7f4ca7b8e355e0f843b190bda8ff4c632ec8d60fb604b",
+    "references/profile.md": "867294b21891ff001ccea32bd34e07f3aaa6faf62f1193b4fdf71aff9ac872f8",
+    "references/protocol.md": "944d037f5e8d80e827ce416efa8f63c9e7be565b93e362b1bdb11579d47b21d1",
+    "scripts/gates.mjs": "be84327d727741957c3598e83edcf94722b7471b3ecec5376da8e8a0022a3d48",
+    "scripts/profile-git.mjs": "2f710ac12ef2d3c7533688b3b00ac3f4fdfa6ab7d0b9815cfc181b3bf4224011",
+    "scripts/profile-journal.mjs": "5a7f2e0b16403cf5a9c2112f93f5f7d437bfc23648dd84fd7b7eaeec7bcf5b48",
+    "scripts/profile.mjs": "846bbfc478176a32df37ab9904c288939a6be6b600623b47c66fc48ff8db19cb"
+  },
+  "skills/project-starter-kit/SKILL.md": "a3fabce2fda0ff478ba1cf55f7be3e5a38556a515bac7cf0cb81458763ce0511",
+  "skills/project-starter-kit/scripts/bootstrap_project.py": "79ac32170c703670655d26c3662e60a30661995700ee47523881d7abcdb3f7ba"
+}

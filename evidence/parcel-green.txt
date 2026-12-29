@@ -1,0 +1,17 @@
+✔ Z/X/Y: timed reveal, no duplicate, recover, rollback (4.5706ms)
+✔ parameter inventory (0.1811ms)
+✔ effect bring (0.6807ms)
+✔ effect open (0.2362ms)
+✔ effect robot (0.2492ms)
+✔ effect reward (0.2287ms)
+✔ atomic load and combinations (0.2819ms)
+✔ playable CLI: help, recovery and optional hint (231.152ms)
+✔ quit exits while input remains open (77.0401ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 424.0631

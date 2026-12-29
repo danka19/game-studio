@@ -1,0 +1,74 @@
+✖ profile: recover after interruption immediately following git init or event creation (324.0767ms)
+✖ profile: a remote history erasing a tombstone is rejected even by a new copy (8667.1996ms)
+✖ profile: intentional corruption of local event is preserved for recovery (969.1714ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 0
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10054.2146
+
+✖ failing tests:
+
+test at tests\profile-integrity.test.mjs:34:1
+✖ profile: recover after interruption immediately following git init or event creation (324.0767ms)
+  AssertionError [ERR_ASSERTION]: GIT_ERROR: ls-tree: fatal: Not a valid object name HEAD
+  
+  
+  1 !== 0
+  
+      at success (~/Documents/Projects/game-studio/tests/profile-integrity.test.mjs:25:10)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/profile-integrity.test.mjs:40:3)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.start (node:internal/test_runner/test:1015:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\profile-integrity.test.mjs:55:1
+✖ profile: a remote history erasing a tombstone is rejected even by a new copy (8667.1996ms)
+  AssertionError [ERR_ASSERTION]: SYNCED: обмен проверен
+  
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/profile-integrity.test.mjs:78:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 0,
+    operator: 'notStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests\profile-integrity.test.mjs:83:1
+✖ profile: intentional corruption of local event is preserved for recovery (969.1714ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /JOURNAL_INVALID/. Input:
+  
+  "Expected property name or '}' in JSON at position 2 (line 1 column 3)\n"
+  
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/profile-integrity.test.mjs:92:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: "Expected property name or '}' in JSON at position 2 (line 1 column 3)\n",
+    expected: /JOURNAL_INVALID/,
+    operator: 'match',
+    diff: 'simple'
+  }

@@ -1,0 +1,28 @@
+✔ approved plan and QA match delivered game (3.0361ms)
+✔ source package: ESM dependencies, Python and YAML (1682.0514ms)
+✔ local and automatic checks cover the same release (0.8122ms)
+✔ on the copied Stamper the two rules must actually differ (150.943ms)
+✔ v2.5 preserves the three modes, seven experts, audit and bounded consent (4.3541ms)
+✔ market owns the search, reusable dated sources, and independent comparison (3.1493ms)
+✔ all review and market relative links resolve; no stale version or escaped backtick (13.5512ms)
+✔ brief checker distinguishes truncated final condition, changes and independent copies (1272.2372ms)
+✔ report checker retains all v2.4 mutation regressions and both formats of G (4997.3229ms)
+✔ game-studio discoverable, shared protocol and working links (8.1451ms)
+✔ game-docs discoverable, shared protocol and working links (2.9303ms)
+✔ game-concept discoverable, shared protocol and working links (1.3904ms)
+✔ game-market discoverable, shared protocol and working links (2.1876ms)
+✔ game-idea-review discoverable, shared protocol and working links (12.0433ms)
+✔ game-design-workshop discoverable, shared protocol and working links (1.8717ms)
+✔ game-simulation discoverable, shared protocol and working links (1.2637ms)
+✔ game-qa discoverable, shared protocol and working links (0.6288ms)
+✔ game-playtest discoverable, shared protocol and working links (1.3259ms)
+✔ all commands routed, dependencies visible (1.8922ms)
+✔ example navigation (5.781ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6416.8033

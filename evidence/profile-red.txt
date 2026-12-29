@@ -1,0 +1,212 @@
+✖ profile: absent read is non-destructive; set, view, update, delete and validate locally (189.3723ms)
+✖ profile: independent offline changes survive repeat sync between two real local Git copies (183.7082ms)
+✖ profile: conflicting edits are visible, not silently applied; explicit resolution converges (183.564ms)
+✖ profile: delete/edit conflict preserves both revisions but permanently suppresses deleted ID (177.8474ms)
+✖ profile: manual Markdown changes and existing legacy file are preserved; network destinations rejected (168.6608ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 0
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1054.0676
+
+✖ failing tests:
+
+test at tests\profile.test.mjs:52:1
+✖ profile: absent read is non-destructive; set, view, update, delete and validate locally (189.3723ms)
+  AssertionError [ERR_ASSERTION]: node:internal/modules/cjs/loader:1459
+    throw err;
+    ^
+  
+  Error: Cannot find module '~\Documents\Projects\game-studio\skills\game-studio\scripts\profile.mjs'
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1456:15)
+      at defaultResolveImpl (node:internal/modules/cjs/loader:1066:19)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1071:22)
+      at Module._load (node:internal/modules/cjs/loader:1242:25)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+      at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+      at node:internal/main/run_main_module:33:47 {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: []
+  }
+  
+  Node.js v24.14.1
+  
+  
+  1 !== 0
+  
+      at ok (~/Documents/Projects/game-studio/tests/profile.test.mjs:29:10)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/profile.test.mjs:54:16)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.start (node:internal/test_runner/test:1015:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\profile.test.mjs:74:1
+✖ profile: independent offline changes survive repeat sync between two real local Git copies (183.7082ms)
+  AssertionError [ERR_ASSERTION]: node:internal/modules/cjs/loader:1459
+    throw err;
+    ^
+  
+  Error: Cannot find module '~\Documents\Projects\game-studio\skills\game-studio\scripts\profile.mjs'
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1456:15)
+      at defaultResolveImpl (node:internal/modules/cjs/loader:1066:19)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1071:22)
+      at Module._load (node:internal/modules/cjs/loader:1242:25)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+      at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+      at node:internal/main/run_main_module:33:47 {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: []
+  }
+  
+  Node.js v24.14.1
+  
+  
+  1 !== 0
+  
+      at ok (~/Documents/Projects/game-studio/tests/profile.test.mjs:29:10)
+      at connect (~/Documents/Projects/game-studio/tests/profile.test.mjs:48:3)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/profile.test.mjs:76:3)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\profile.test.mjs:105:1
+✖ profile: conflicting edits are visible, not silently applied; explicit resolution converges (183.564ms)
+  AssertionError [ERR_ASSERTION]: node:internal/modules/cjs/loader:1459
+    throw err;
+    ^
+  
+  Error: Cannot find module '~\Documents\Projects\game-studio\skills\game-studio\scripts\profile.mjs'
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1456:15)
+      at defaultResolveImpl (node:internal/modules/cjs/loader:1066:19)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1071:22)
+      at Module._load (node:internal/modules/cjs/loader:1242:25)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+      at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+      at node:internal/main/run_main_module:33:47 {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: []
+  }
+  
+  Node.js v24.14.1
+  
+  
+  1 !== 0
+  
+      at ok (~/Documents/Projects/game-studio/tests/profile.test.mjs:29:10)
+      at connect (~/Documents/Projects/game-studio/tests/profile.test.mjs:48:3)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/profile.test.mjs:107:3)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\profile.test.mjs:134:1
+✖ profile: delete/edit conflict preserves both revisions but permanently suppresses deleted ID (177.8474ms)
+  AssertionError [ERR_ASSERTION]: node:internal/modules/cjs/loader:1459
+    throw err;
+    ^
+  
+  Error: Cannot find module '~\Documents\Projects\game-studio\skills\game-studio\scripts\profile.mjs'
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1456:15)
+      at defaultResolveImpl (node:internal/modules/cjs/loader:1066:19)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1071:22)
+      at Module._load (node:internal/modules/cjs/loader:1242:25)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+      at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+      at node:internal/main/run_main_module:33:47 {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: []
+  }
+  
+  Node.js v24.14.1
+  
+  
+  1 !== 0
+  
+      at ok (~/Documents/Projects/game-studio/tests/profile.test.mjs:29:10)
+      at connect (~/Documents/Projects/game-studio/tests/profile.test.mjs:48:3)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/profile.test.mjs:136:3)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\profile.test.mjs:167:1
+✖ profile: manual Markdown changes and existing legacy file are preserved; network destinations rejected (168.6608ms)
+  AssertionError [ERR_ASSERTION]: node:internal/modules/cjs/loader:1459
+    throw err;
+    ^
+  
+  Error: Cannot find module '~\Documents\Projects\game-studio\skills\game-studio\scripts\profile.mjs'
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1456:15)
+      at defaultResolveImpl (node:internal/modules/cjs/loader:1066:19)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1071:22)
+      at Module._load (node:internal/modules/cjs/loader:1242:25)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+      at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+      at node:internal/main/run_main_module:33:47 {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: []
+  }
+  
+  Node.js v24.14.1
+  
+  
+  1 !== 0
+  
+      at ok (~/Documents/Projects/game-studio/tests/profile.test.mjs:29:10)
+      at connect (~/Documents/Projects/game-studio/tests/profile.test.mjs:48:3)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/profile.test.mjs:169:3)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

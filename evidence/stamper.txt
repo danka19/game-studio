@@ -1,0 +1,13 @@
+✔ The Stamper: isolated real loader and four fixed-value mutants (1437.3695ms)
+ℹ calculation → pressure.dismissal fixed at 5 →  [ERR_ASSERTION]: dismissal=7 (1 failed, 3 passed)
+ℹ game → pressure.relief fixed at 2 →  [ERR_ASSERTION]: relief=0 (1 failed, 3 passed)
+ℹ finance → finance.cut_at fixed at '60' →  [ERR_ASSERTION]: cut_at=81 (1 failed, 3 passed)
+ℹ finance → finance.minimum fixed at '30' →  [ERR_ASSERTION]: minimum=45 (1 failed, 3 passed)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1564.2426

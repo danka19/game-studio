@@ -1,0 +1,222 @@
+add skills/game-studio
+add skills/game-docs
+add skills/game-concept
+add skills/game-market
+update skills/game-idea-review
+   SKILL.md
+   agents/openai.yaml
+   references/auditor.md
+   references/concept.md
+   references/market.md
+   references/project.md
+   references/report.md
+   references/reviewers.md
+   scripts/check_report.py
+add skills/game-design-workshop
+add skills/game-simulation
+add skills/game-qa
+add skills/game-playtest
+update skills/project-starter-kit/scripts/bootstrap_project.py
+update skills/project-starter-kit/SKILL.md
+update AGENTS.md
+add game-studio-install.json
+verified backup ~\AppData\Local\Temp\tmplhpirwmy\back
+test_interrupted_install (__main__.Installer.test_interrupted_install) ... FAIL
+test_refresh (__main__.Installer.test_refresh) ... FAIL
+
+======================================================================
+FAIL: test_interrupted_install (__main__.Installer.test_interrupted_install)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 72, in test_interrupted_install
+    self.assertIn(b'concurrent edit',snapshot(self.root).values())
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: b'concurrent edit' not found in dict_values([b'{\n  "after": {\n    "AGENTS.md": "c938aea54501521fbb8a996cbe19c614... [file bytes omitted]\n
+======================================================================
+FAIL: test_refresh (__main__.Installer.test_refresh)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 82, in test_refresh
+    self.assertIn('drift',run('verify',False))
+                          ~~~^^^^^^^^^^^^^^^^
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 78, in run
+    return self.cmd(clone/'tools/deploy.py',mode,'--home',self.home,'--backup',self.root/mode,ok=ok)
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 26, in cmd
+    self.assertEqual(r.returncode==0,ok,r.stdout+r.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True != False : unchanged
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 2.831s
+
+FAILED (failures=2)
+✖ init leaves no partial project when docs is a file (84.1828ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 182.9846
+
+✖ failing tests:
+
+test at tests\docs.test.mjs:143:1
+✖ init leaves no partial project when docs is a file (84.1828ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+  +   'AGENTS.md',
+      'docs'
+    ]
+  
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/docs.test.mjs:148:9)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.start (node:internal/test_runner/test:1015:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'AGENTS.md', 'docs' ],
+    expected: [ 'docs' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+✖ built-in import aliases cannot bypass a module boundary (73.5093ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 185.9079
+
+✖ failing tests:
+
+test at tests\engineering.test.mjs:49:1
+✖ built-in import aliases cannot bypass a module boundary (73.5093ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception: fs
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/engineering.test.mjs:54:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.start (node:internal/test_runner/test:1015:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /forbidden/,
+    operator: 'throws',
+    diff: 'simple'
+  }
+✖ migration cannot overwrite a second name of the same document (78.6739ms)
+✖ init never advertises a new version over an existing map (138.7869ms)
+✖ Windows aliases cannot collide with existing migration paths (71.6408ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 0
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 391.838
+
+✖ failing tests:
+
+test at tests\docs.test.mjs:152:1
+✖ migration cannot overwrite a second name of the same document (78.6739ms)
+  AssertionError [ERR_ASSERTION]: Expected "actual" to be strictly unequal to: 0
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/docs.test.mjs:157:9)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.start (node:internal/test_runner/test:1015:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 0,
+    operator: 'notStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests\docs.test.mjs:161:1
+✖ init never advertises a new version over an existing map (138.7869ms)
+  AssertionError [ERR_ASSERTION]: The input was expected to not match the regular expression /готов.*godot/. Input:
+  
+  'Минимум документов готов (godot).\n'
+  
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/docs.test.mjs:165:9)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Минимум документов готов (godot).\n',
+    expected: /готов.*godot/,
+    operator: 'doesNotMatch',
+    diff: 'simple'
+  }
+
+test at tests\docs.test.mjs:168:1
+✖ Windows aliases cannot collide with existing migration paths (71.6408ms)
+  AssertionError [ERR_ASSERTION]: old.md.
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/docs.test.mjs:173:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 0,
+    operator: 'notStrictEqual',
+    diff: 'simple'
+  }
+add skills/game-studio
+add skills/game-docs
+add skills/game-concept
+add skills/game-market
+update skills/game-idea-review
+   SKILL.md
+   agents/openai.yaml
+   references/auditor.md
+   references/concept.md
+   references/market.md
+   references/project.md
+   references/report.md
+   references/reviewers.md
+   scripts/check_report.py
+add skills/game-design-workshop
+add skills/game-simulation
+add skills/game-qa
+add skills/game-playtest
+update skills/project-starter-kit/scripts/bootstrap_project.py
+update skills/project-starter-kit/SKILL.md
+update AGENTS.md
+add game-studio-install.json
+verified backup ~\AppData\Local\Temp\tmpfdkrfzzm\back
+test_update_while_displacing_original (__main__.Installer.test_update_while_displacing_original) ... FAIL
+
+======================================================================
+FAIL: test_update_while_displacing_original (__main__.Installer.test_update_while_displacing_original)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~\Documents\Projects\game-studio\tests\deploy_test.py", line 83, in test_update_while_displacing_original
+    with self.assertRaisesRegex(ValueError,'drift'):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 1.004s
+
+FAILED (failures=1)
+install verified ~\AppData\Local\Temp\tmpfdkrfzzm\sandbox

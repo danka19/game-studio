@@ -1,0 +1,17 @@
+{
+  "skills/game-idea-review": {
+    "SKILL.md": "801b3067952465d6a62dab71f418ef7027d910b498f0f9ae74ecac3f1b1bbb77",
+    "agents/openai.yaml": "2adc0a1ac5fa64222a7f7f8a2c14358c3ada384c626b549bae6c9a91245ed17e",
+    "references/auditor.md": "a9ea8639a723a3a7921cc56cd8164a014acea69992fa9c4b4fbd7c8b35cc195c",
+    "references/concept.md": "af22b37cbf6eca041945b138b8d8f6fa1775bda07650c2b6a6107837bc6e4558",
+    "references/market.md": "6ba1a042007e6ab1ff758c864442c010d028a8ff2b87d7a618593823243a25aa",
+    "references/method.md": "2a2080834bf48d17f1f82694beeb2a522eed19fad78e091755949b760c12ca78",
+    "references/project.md": "3272315e7680694bbe79816d677ec86be853e01f303e5f630db5d8f474f07db6",
+    "references/report.md": "5f678fa56f28ceb7d5ecce857655422ba123fded7f94a92df57d7abb4ba7eced",
+    "references/reviewers.md": "3a03e85e9e593ba2088267dcda79f46b1a4f4527b73c1ac98b41301993a8c0e3",
+    "scripts/check_brief.py": "bdb619c11fc184cf97eae4df4c163dc6f4f63c92940c1d3f33b412d3856dfee4",
+    "scripts/check_report.py": "09b7b563607a1a560cc6a93e3b27e601d900d52fc8658ef1175985c95d95dd61"
+  },
+  "skills/project-starter-kit/SKILL.md": "36ec925cc175b61ac358a78eeb05ed6e364c345aed980623bc426b1e3a9f0b5e",
+  "skills/project-starter-kit/scripts/bootstrap_project.py": "a7a83d57d732a03dd192ee0380c53a52a5995fc61d1f8504d35e1122c98cb674"
+}

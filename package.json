@@ -1,0 +1,12 @@
+{
+  "name": "game-studio",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node tools/check.mjs",
+    "watch": "node --watch-path=skills --watch-path=tests --watch-path=examples --watch-path=integration --watch-path=tools tools/check.mjs"
+  }
+}

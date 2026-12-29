@@ -1,0 +1,10 @@
+✔ same game operation across strategies and paired seeds (1.9865ms)
+✔ invalid scenarios cannot masquerade as zero (0.5467ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 96.16

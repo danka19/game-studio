@@ -1,0 +1,3 @@
+## Game projects
+
+For a game idea use the game-docs skill and bootstrap_project.py --game --target <root>. This branch replaces generic bootstrapping for games. Use --game --dry-run for a preview and --game --check to verify. Create only the three initial documents. Keep docs/README.md as overview and navigation. Link to the selected version's STATUS.md for build evidence, and from PLAN.md to existing roadmap phases and OpenSpec changes as they become relevant. Never duplicate the current phase, decisions or per-version status in the index. Preserve existing project workflows. Use game-docs for migrations with an approved sample before changing an existing game's layout. Do not run the generic migration or cleanup steps below on games.

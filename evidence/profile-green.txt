@@ -1,0 +1,17 @@
+✔ profile: recover after interruption immediately following git init or event creation (1404.3326ms)
+✔ profile: a remote history erasing a tombstone is rejected even by a new copy (8571.14ms)
+✔ profile: intentional corruption of local event is preserved for recovery (1415.0713ms)
+✔ profile: local Git configuration cannot redirect a profile to another repository (1790.0525ms)
+✔ profile: absent read is non-destructive; set, view, update, delete and validate locally (4375.1524ms)
+✔ profile: independent offline changes survive repeat sync between two real local Git copies (21874.002ms)
+✔ profile: conflicting edits are visible, not silently applied; explicit resolution converges (24743.5746ms)
+✔ profile: delete/edit conflict preserves both revisions but permanently suppresses deleted ID (27849.055ms)
+✔ profile: manual Markdown changes and existing legacy file are preserved; network destinations rejected (9859.3499ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 88829.7314

@@ -1,0 +1,217 @@
+✖ game-studio discoverable, shared protocol and working links (20.108ms)
+✖ game-docs discoverable, shared protocol and working links (0.3903ms)
+✖ game-concept discoverable, shared protocol and working links (0.2587ms)
+✖ game-market discoverable, shared protocol and working links (0.2474ms)
+✖ game-idea-review discoverable, shared protocol and working links (0.2558ms)
+✖ game-design-workshop discoverable, shared protocol and working links (0.2335ms)
+✖ game-simulation discoverable, shared protocol and working links (0.2313ms)
+✖ game-qa discoverable, shared protocol and working links (0.1931ms)
+✖ game-playtest discoverable, shared protocol and working links (0.236ms)
+✖ all commands routed, dependencies visible (0.449ms)
+✖ example navigation (5.7954ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 0
+ℹ fail 11
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 176.9397
+
+✖ failing tests:
+
+test at tests\skills.test.mjs:8:25
+✖ game-studio discoverable, shared protocol and working links (20.108ms)
+  Error: ENOENT: no such file or directory, open '~\Documents\Projects\game-studio\skills\game-studio\SKILL.md'
+      at readFileSync (node:fs:440:20)
+      at read (~/Documents/Projects/game-studio/tests/skills.test.mjs:6:15)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/skills.test.mjs:10:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.start (node:internal/test_runner/test:1015:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: '~\\Documents\\Projects\\game-studio\\skills\\game-studio\\SKILL.md'
+  }
+
+test at tests\skills.test.mjs:8:25
+✖ game-docs discoverable, shared protocol and working links (0.3903ms)
+  Error: ENOENT: no such file or directory, open '~\Documents\Projects\game-studio\skills\game-docs\SKILL.md'
+      at readFileSync (node:fs:440:20)
+      at read (~/Documents/Projects/game-studio/tests/skills.test.mjs:6:15)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/skills.test.mjs:10:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: '~\\Documents\\Projects\\game-studio\\skills\\game-docs\\SKILL.md'
+  }
+
+test at tests\skills.test.mjs:8:25
+✖ game-concept discoverable, shared protocol and working links (0.2587ms)
+  Error: ENOENT: no such file or directory, open '~\Documents\Projects\game-studio\skills\game-concept\SKILL.md'
+      at readFileSync (node:fs:440:20)
+      at read (~/Documents/Projects/game-studio/tests/skills.test.mjs:6:15)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/skills.test.mjs:10:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: '~\\Documents\\Projects\\game-studio\\skills\\game-concept\\SKILL.md'
+  }
+
+test at tests\skills.test.mjs:8:25
+✖ game-market discoverable, shared protocol and working links (0.2474ms)
+  Error: ENOENT: no such file or directory, open '~\Documents\Projects\game-studio\skills\game-market\SKILL.md'
+      at readFileSync (node:fs:440:20)
+      at read (~/Documents/Projects/game-studio/tests/skills.test.mjs:6:15)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/skills.test.mjs:10:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: '~\\Documents\\Projects\\game-studio\\skills\\game-market\\SKILL.md'
+  }
+
+test at tests\skills.test.mjs:8:25
+✖ game-idea-review discoverable, shared protocol and working links (0.2558ms)
+  Error: ENOENT: no such file or directory, open '~\Documents\Projects\game-studio\skills\game-idea-review\SKILL.md'
+      at readFileSync (node:fs:440:20)
+      at read (~/Documents/Projects/game-studio/tests/skills.test.mjs:6:15)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/skills.test.mjs:10:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: '~\\Documents\\Projects\\game-studio\\skills\\game-idea-review\\SKILL.md'
+  }
+
+test at tests\skills.test.mjs:8:25
+✖ game-design-workshop discoverable, shared protocol and working links (0.2335ms)
+  Error: ENOENT: no such file or directory, open '~\Documents\Projects\game-studio\skills\game-design-workshop\SKILL.md'
+      at readFileSync (node:fs:440:20)
+      at read (~/Documents/Projects/game-studio/tests/skills.test.mjs:6:15)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/skills.test.mjs:10:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: '~\\Documents\\Projects\\game-studio\\skills\\game-design-workshop\\SKILL.md'
+  }
+
+test at tests\skills.test.mjs:8:25
+✖ game-simulation discoverable, shared protocol and working links (0.2313ms)
+  Error: ENOENT: no such file or directory, open '~\Documents\Projects\game-studio\skills\game-simulation\SKILL.md'
+      at readFileSync (node:fs:440:20)
+      at read (~/Documents/Projects/game-studio/tests/skills.test.mjs:6:15)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/skills.test.mjs:10:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: '~\\Documents\\Projects\\game-studio\\skills\\game-simulation\\SKILL.md'
+  }
+
+test at tests\skills.test.mjs:8:25
+✖ game-qa discoverable, shared protocol and working links (0.1931ms)
+  Error: ENOENT: no such file or directory, open '~\Documents\Projects\game-studio\skills\game-qa\SKILL.md'
+      at readFileSync (node:fs:440:20)
+      at read (~/Documents/Projects/game-studio/tests/skills.test.mjs:6:15)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/skills.test.mjs:10:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: '~\\Documents\\Projects\\game-studio\\skills\\game-qa\\SKILL.md'
+  }
+
+test at tests\skills.test.mjs:8:25
+✖ game-playtest discoverable, shared protocol and working links (0.236ms)
+  Error: ENOENT: no such file or directory, open '~\Documents\Projects\game-studio\skills\game-playtest\SKILL.md'
+      at readFileSync (node:fs:440:20)
+      at read (~/Documents/Projects/game-studio/tests/skills.test.mjs:6:15)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/skills.test.mjs:10:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: '~\\Documents\\Projects\\game-studio\\skills\\game-playtest\\SKILL.md'
+  }
+
+test at tests\skills.test.mjs:21:1
+✖ all commands routed, dependencies visible (0.449ms)
+  Error: ENOENT: no such file or directory, open '~\Documents\Projects\game-studio\skills\game-studio\SKILL.md'
+      at readFileSync (node:fs:440:20)
+      at read (~/Documents/Projects/game-studio/tests/skills.test.mjs:6:15)
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/skills.test.mjs:22:15)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: '~\\Documents\\Projects\\game-studio\\skills\\game-studio\\SKILL.md'
+  }
+
+test at tests\skills.test.mjs:26:1
+✖ example navigation (5.7954ms)
+  AssertionError [ERR_ASSERTION]: examples\parcel\docs\versions\main\STATUS.md → ../../../../../evidence/parcel-qa.md
+      at TestContext.<anonymous> (~/Documents/Projects/game-studio/tests/skills.test.mjs:30:70)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

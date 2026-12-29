@@ -1,0 +1,37 @@
+✔ init создаёт только три документа, повтор сохраняет авторский текст (273.5475ms)
+✔ образец проверяется без записи, перенос требует согласования и свежего отпечатка (446.3274ms)
+✔ занятая цель и попытка выхода из корня блокируют все изменения (157.9627ms)
+✔ check ловит битые внутренние ссылки, дубли правил и чужую версию (771.2265ms)
+✔ check проверяет якорь внутри текущего и соседнего Markdown-файла (243.1554ms)
+✔ reject dependency cycles, disallowed edges and missing imports (272.2463ms)
+✔ real module boundaries (64.544ms)
+✔ uncovered, stale and ambiguous mutations block acceptance (0.4627ms)
+✔ every parcel setting is killed by its own behavioral test (681.1323ms)
+ℹ bring → effect bring failed as expected
+ℹ open → effect open failed as expected
+ℹ robot → effect robot failed as expected
+ℹ reward → effect reward failed as expected
+✔ Z/X/Y: timed reveal, no duplicate, recover, rollback (4.1152ms)
+✔ parameter inventory (0.3965ms)
+✔ effect bring (0.9559ms)
+✔ effect open (0.2758ms)
+✔ effect robot (0.3462ms)
+✔ effect reward (0.3186ms)
+✔ atomic load and combinations (0.4627ms)
+✔ playable CLI: help, recovery and optional hint (235.7399ms)
+✔ quit exits while input remains open (71.8165ms)
+✔ same game operation across strategies and paired seeds (2.7576ms)
+✔ invalid scenarios cannot masquerade as zero (0.9487ms)
+✔ The Stamper: isolated real loader and four fixed-value mutants (1602.1455ms)
+ℹ calculation → pressure.dismissal fixed at 5 →  [ERR_ASSERTION]: dismissal=7 (1 failed, 3 passed)
+ℹ game → pressure.relief fixed at 2 →  [ERR_ASSERTION]: relief=0 (1 failed, 3 passed)
+ℹ finance → finance.cut_at fixed at '60' →  [ERR_ASSERTION]: cut_at=81 (1 failed, 3 passed)
+ℹ finance → finance.minimum fixed at '30' →  [ERR_ASSERTION]: minimum=45 (1 failed, 3 passed)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1999.9159
